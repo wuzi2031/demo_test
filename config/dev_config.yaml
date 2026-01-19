@@ -1,0 +1,62 @@
+TEST_REPORT:
+  # 报告名称
+  report_name: 软件部自动化测试报告
+  # 报告存放路径
+  report_path: D:\pythonproject\test
+  # 报告日志级别，可选值：warn、debug、info、error
+  log_level: info
+  # 是否在工程开启 http 访问报告，可选值：true、false
+  report_http_server: true
+EXECUTION_PARAMETERS:
+  # 执行环境是否清理
+  env_clear: true
+  # 用例标签，可选值：冒烟 smoke、回归 regression、集成 integration、不传（表示所有）
+  case_mark:
+  # 通过用例目录执行开关，可选值：true、false
+  execute_folder: true
+  # 执行的用例文件目录（cases 下路径）
+  target_folder: login
+USER_CONFIGURE:
+  # 本节点可以自由配置，脚本通过 self.user_config[your_key] 获取
+  mssp_root_url: https://192.168.50.16:5000
+  # 登录用户
+  login_user: 15882135535
+  # 登录密码
+  login_password: admin
+DATABASES:
+  iot_base:
+    engine: mysql
+    # 数据库名
+    database: iot_base
+    # 数据库用户
+    user: root
+    # 数据库密码
+    password: action2023
+    # 数据库主机地址
+    host: 192.168.50.16
+    # 数据库端口
+    port: 5869
+  0:
+    engine: redis
+    # 数据库编号
+    database: 0
+    # 数据库用户
+    user: root
+    # 数据库密码
+    password: sa@password
+    # 数据库主机地址
+    host: 192.168.50.16
+    # 数据库端口
+    port: 6973
+  DeviceData:
+    engine: mongo
+    # 数据库名
+    database: DeviceData
+    # 数据库用户
+    user: admin
+    # 数据库密码
+    password: action98
+    # 数据库主机地址
+    host: 192.168.50.16
+    # 数据库端口
+    port: 5870
